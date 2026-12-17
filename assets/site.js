@@ -84,9 +84,9 @@
       if (!pano.ok) return;
       var big = pano.maxTex >= 6000 && window.innerWidth > 900;
       note.textContent = 'Loading the room…';
-      pano.load('assets/pano/' + room + (big ? '-6000' : '-4096') + '.jpg', function (ok) {
+      pano.load('assets/pano/' + room + (big ? '-6000' : '-4096') + '.jpg', function (ok, why) {
         if (current !== room) return;
-        if (!ok) { note.textContent = 'This view could not be loaded.'; return; }
+        if (!ok) { box.classList.remove('ready'); note.textContent = why === 'blocked' ? 'The 360° view works once the page is served from a website, not opened from a folder.' : 'This view could not be loaded.'; return; }
         box.classList.add('ready'); pano.yaw = START[room] || 0; pano.pitch = 0; pano.fov = 70; pano.draw();
         note.textContent = touched ? '' : 'Drag to look around';
         if (!touched && !reduce) { pano.spin = 0.05; pano.run(); }
