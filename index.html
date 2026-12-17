@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>American Farmhouse: a 3ds Max and V-Ray render study</title>
+<meta name="description" content="Jay Osborne's open-source American Farmhouse plans rebuilt in 3ds Max and rendered in V-Ray: fourteen stills, four 360° rooms and the exact workflow, including props generated with ComfyUI and TRELLIS.2.">
+<meta property="og:title" content="American Farmhouse: a 3ds Max and V-Ray render study">
+<meta property="og:description" content="Fourteen stills, four 360° rooms and the exact workflow behind them.">
+<meta property="og:image" content="assets/renders/hero-1200.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=zodiak@100,300&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 fill=%27%230f1f10%27/%3E%3Cpath d=%27M5 17 16 7l11 10v9H5z%27 fill=%27%23c6f19d%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <div class="hero-media" aria-hidden="true">
+    <img class="on" src="assets/renders/hero-2400.jpg" srcset="assets/renders/hero-portrait.jpg 1080w, assets/renders/hero-2400.jpg 2400w, assets/renders/hero-3840.jpg 3840w" sizes="100vw" width="3840" height="2400" alt="">
+    <img src="assets/renders/exterior-front-1600.jpg" srcset="assets/renders/exterior-front-1600.jpg 1600w, assets/renders/exterior-front-2880.jpg 2880w" sizes="100vw" width="2880" height="1800" alt="" loading="lazy">
+    <img src="assets/renders/exterior-north-east-1600.jpg" srcset="assets/renders/exterior-north-east-1600.jpg 1600w, assets/renders/exterior-north-east-2880.jpg 2880w" sizes="100vw" width="2880" height="1800" alt="" loading="lazy">
+  </div>
+  <p class="letterhead">Jeremy Anderson<br>Render study<br>December 2026</p>
+  <nav class="hero-nav" aria-label="Sections">
+    <a href="#renders">Renders</a><a href="#rooms">360° rooms</a><a href="#workflow">Workflow</a><a href="#credits">Credits</a>
+  </nav>
+  <div class="hero-foot">
+    <h1>American<br>Farmhouse</h1>
+    <div class="hero-say">
+      <p>An open-source plan set of twelve sheets, rebuilt in 3ds Max and rendered in V-Ray.</p>
+      <a class="btn" href="#rooms">Look around the rooms</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="field-paper intro" aria-labelledby="intro-h">
+  <h2 id="intro-h" class="visually-hidden">What this is</h2>
+  <p class="statement reveal">Jay Osborne drew this farmhouse and gave the plans away: 1,945 square feet, a wrap-around porch, one acre.</p>
+  <div class="intro-cols">
+    <p class="reveal">This study builds the house in 3ds Max to the dimensions on his sheets, lights it twice, and renders it in V-Ray: fourteen stills and four rooms you can stand in.</p>
+    <p class="reveal">The modelling was scripted with an AI assistant under my direction. Further down, the page says exactly which parts were scripted, which came from a library and which were generated, and with what settings.</p>
+  </div>
+</section>
+
+<section class="triptych" id="exteriors" aria-labelledby="ext-h">
+  <div class="triptych-stage">
+    <div class="triptych-head">
+      <h2 id="ext-h">Outside at blue hour</h2>
+      <p>Lit by a dusk sky, with every lamp in the house switched on.</p>
+    </div>
+    <div class="triptych-row" aria-hidden="false">
+      <img class="t-side t-left" src="assets/renders/exterior-front-1600.jpg" width="2880" height="1800" loading="lazy" alt="The front of the farmhouse at dusk, seen across the picket fence">
+      <img class="t-mid" src="assets/renders/front-porch-1600.jpg" width="2880" height="1800" loading="lazy" alt="The front porch at dusk with two rocking chairs and lit wall lanterns">
+      <img class="t-side t-right" src="assets/renders/exterior-north-east-1600.jpg" width="2880" height="1800" loading="lazy" alt="The north-east corner at dusk with the garage and upper porch">
+    </div>
+  </div>
+</section>
+
+<section class="band" id="interiors" aria-labelledby="int-h">
+  <h2 id="int-h" class="reveal">Inside by daylight</h2>
+  <div class="band-row">
+    <figure class="p5"><img src="assets/renders/kitchen-dining-1600.jpg" width="2880" height="1800" loading="lazy" alt="Kitchen and dining room with white cabinets, oak floor and a round table"><figcaption>Kitchen<br>and dining</figcaption></figure>
+    <figure class="p2"><img src="assets/renders/sink-nook-1600.jpg" width="2880" height="1800" loading="lazy" alt="Sink nook with an apron-front sink under two windows"></figure>
+    <figure class="p3"><img src="assets/renders/main-bedroom-1600.jpg" width="2880" height="1800" loading="lazy" alt="Main bedroom with a bed, a gas stove and mantel sconces"></figure>
+    <figure class="p2"><img src="assets/renders/family-room-1600.jpg" width="2880" height="1800" loading="lazy" alt="Family room with a sofa and a ceiling fan"></figure>
+  </div>
+  <p class="band-cap reveal">Eight interiors, lit by a low south-east sun and the plan's own light fittings.</p>
+</section>
+
+<section class="field-black rooms" id="rooms" aria-labelledby="rooms-h">
+  <div class="rooms-head">
+    <h2 id="rooms-h" class="reveal">Stand in four rooms</h2>
+    <p class="reveal">Drag to look around. Each view is one 360° render, 6000 by 3000 pixels.</p>
+  </div>
+  <div class="pano" id="pano">
+    <canvas id="pano-canvas" tabindex="0" aria-label="360 degree view. Drag, or use the arrow keys, to look around."></canvas>
+    <img id="pano-fallback" src="assets/pano/kitchen-poster.jpg" width="1200" height="600" alt="Kitchen and dining room, part of the 360° render" loading="lazy">
+    <p class="pano-note" id="pano-note" role="status"></p>
+    <div class="pano-tools">
+      <button type="button" id="pano-out" aria-label="Zoom out">−</button>
+      <button type="button" id="pano-in" aria-label="Zoom in">+</button>
+      <button type="button" id="pano-full">Full screen</button>
+    </div>
+  </div>
+  <div class="rooms-pick" role="group" aria-label="Choose a room">
+    <button type="button" class="room on" data-room="kitchen" aria-pressed="true">Kitchen and dining</button>
+    <button type="button" class="room" data-room="living" aria-pressed="false">Living room</button>
+    <button type="button" class="room" data-room="main-bedroom" aria-pressed="false">Main bedroom</button>
+    <button type="button" class="room" data-room="porch" aria-pressed="false">Front porch</button>
+  </div>
+</section>
+
+<section class="tiles" id="renders" aria-labelledby="renders-h">
+  <div class="tiles-grid">
+    <h2 id="renders-h" class="reveal">Every<br>final frame</h2>
+    <!-- tiles are written by site.js from the list below, and work as plain links without it -->
+    <ul id="tile-list">
+      <li><a href="assets/renders/hero-3840.jpg" data-s="exterior-south-east" data-look="Blue hour">Exterior, south-east</a></li>
+      <li><a href="assets/renders/kitchen-dining-2880.jpg" data-s="kitchen-dining" data-look="Daylight">Kitchen and dining</a></li>
+      <li><a href="assets/renders/living-room-2880.jpg" data-s="living-room" data-look="Daylight">Living room</a></li>
+      <li><a href="assets/renders/exterior-front-2880.jpg" data-s="exterior-front" data-look="Blue hour">Exterior, front</a></li>
+      <li><a href="assets/renders/aerial-daylight-2880.jpg" data-s="aerial-daylight" data-look="Daylight">Aerial</a></li>
+      <li><a href="assets/renders/main-bedroom-2880.jpg" data-s="main-bedroom" data-look="Daylight">Main bedroom</a></li>
+      <li><a href="assets/renders/front-porch-2880.jpg" data-s="front-porch" data-look="Blue hour">Front porch</a></li>
+      <li><a href="assets/renders/sink-nook-2880.jpg" data-s="sink-nook" data-look="Daylight">Sink nook</a></li>
+      <li><a href="assets/renders/master-bath-2880.jpg" data-s="master-bath" data-look="Daylight">Master bath</a></li>
+      <li><a href="assets/renders/exterior-north-east-2880.jpg" data-s="exterior-north-east" data-look="Blue hour">Exterior, north-east</a></li>
+      <li><a href="assets/renders/entry-stair-2880.jpg" data-s="entry-stair" data-look="Daylight">Entry and stair</a></li>
+      <li><a href="assets/renders/family-room-2880.jpg" data-s="family-room" data-look="Daylight">Family room</a></li>
+      <li><a href="assets/renders/aerial-blue-hour-2880.jpg" data-s="aerial-blue-hour" data-look="Blue hour">Aerial</a></li>
+      <li><a href="assets/renders/bedroom-2-2880.jpg" data-s="bedroom-2" data-look="Daylight">Bedroom 2</a></li>
+    </ul>
+  </div>
+  <p class="tiles-note reveal">Stills are 2880 by 1800 pixels; the south-east exterior is 3840 by 2400. Select any frame to open it full size.</p>
+</section>
+
+<section class="field-paper sheet" id="sheet" aria-labelledby="sheet-h">
+  <h2 id="sheet-h" class="reveal">Built to the sheet</h2>
+
+  <div class="pair pair-a">
+    <a class="drawing reveal" href="assets/plans/site-plan.png"><img src="assets/plans/site-plan.png" width="1862" height="1710" loading="lazy" alt="Sheet A0.1, the site plan: house, fence, drive and tree positions on a one-acre lot"></a>
+    <p class="reveal"><strong>On the site plan,</strong> sheet A0.1 places the house, the fence, the apple row and the drive on a one-acre lot. The fence, the walks and the named trees stand where the plan draws them. One departure: the drive is paved, where the plan calls for gravel.</p>
+    <img class="render reveal" src="assets/renders/aerial-daylight-1600.jpg" width="2880" height="1800" loading="lazy" alt="Aerial render in daylight showing the house, fence, drive and planting">
+  </div>
+
+  <div class="pair pair-b">
+    <img class="render reveal" src="assets/renders/sink-nook-1600.jpg" width="2880" height="1800" loading="lazy" alt="Render of the sink nook: apron-front sink, wall cabinets and open oak shelves">
+    <p class="reveal"><strong>In the kitchen elevation,</strong> sheet A4.1 draws the sink run on the diagonal wall: sink, an 18-inch dishwasher, wall cabinets and wood shelves. The cabinets were modelled to those widths, then checked against the drawing in a render.</p>
+    <a class="drawing reveal" href="assets/plans/kitchen-elevation.png"><img src="assets/plans/kitchen-elevation.png" width="1631" height="1386" loading="lazy" alt="Sheet A4.1, kitchen elevation 1: sink, dishwasher, wall cabinets and wood shelves"></a>
+  </div>
+
+  <div class="pair pair-c">
+    <a class="drawing reveal" href="assets/plans/stove-detail.png"><img src="assets/plans/stove-detail.png" width="1683" height="1241" loading="lazy" alt="Sheet A4.0, woodstove and surround: stove six inches off a slate panel inside a brick arch"></a>
+    <img class="render reveal" id="stove-render" src="assets/renders/detail-stove-1600.jpg" width="1800" height="1200" loading="lazy" alt="Render of the wood stove standing in front of black slate tiles inside a brick arch">
+    <p class="reveal"><strong>At the stove detail,</strong> sheet A4.0 draws a wood stove six inches off a panel of black slate inside a brick arch, with a connector pipe through the wall. A first version left the slate as one dark surface and it read as an open fireplace. Separate tiles and a black pipe put that right.</p>
+  </div>
+</section>
+
+<section class="list" id="workflow" aria-labelledby="flow-h">
+  <h2 id="flow-h" class="reveal">From twelve sheets<br>to fourteen frames</h2>
+  <div class="list-body">
+    <div class="list-aside">
+      <p class="reveal">Every change went into 3ds Max as a short Python job, about 240 of them, each one saved. Claude, Anthropic's AI model, wrote and ran the scripts. I chose the plans, reviewed every room in test renders and called the fixes.</p>
+      <p class="reveal">An earlier draft of the scene was started with ChatGPT through the 3ds Max MCP server, then rebuilt to the drawings.</p>
+      <img class="reveal" src="assets/plans/first-floor.png" width="1700" height="1632" loading="lazy" alt="Sheet A1.0, the dimensioned first-floor plan the walls were built from">
+    </div>
+    <table class="steps">
+      <caption class="visually-hidden">The steps, what each one did, and the tool used</caption>
+      <thead class="visually-hidden"><tr><th scope="col">Step</th><th scope="col">What it did</th><th scope="col">Tool</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Measure</th><td>Dimensions read from the PDF's vector data at 1.5 points to the inch, written out as plan coordinates.</td><td>PyMuPDF</td></tr>
+        <tr><th scope="row">Shell</th><td>Walls, floors, roof planes, porches and stairs extruded from those coordinates. First floor at 0, second at 120 inches.</td><td>3ds Max 2027, Python</td></tr>
+        <tr><th scope="row">Openings and trim</th><td>Windows, doors, jambs, casings, baseboards, crown and beadboard ceilings, to the schedules on A4.2.</td><td>Python in 3ds Max</td></tr>
+        <tr class="gap"><th scope="row">Kitchen and baths</th><td>Cabinet runs, vanities, mirror cabinets, wall tile and two-inch hex floor tile, to the elevations on A4.1.</td><td>Python, V-Ray Enmesh</td></tr>
+        <tr><th scope="row">Furnishing</th><td>Furniture, appliances, lamps and plants: about a hundred library models, placed by script and checked room by room.</td><td>Chaos Cosmos</td></tr>
+        <tr><th scope="row">Generated props</th><td>Nine fixtures the library had no close match for, made from a text prompt. Details below.</td><td>ComfyUI, TRELLIS.2</td></tr>
+        <tr><th scope="row">Site</th><td>Fence, walks, drive and lawn, with every tree at its position on A0.1.</td><td>Chaos Cosmos, Chaos Scatter</td></tr>
+        <tr class="gap"><th scope="row">Light</th><td>Two set-ups. Blue hour: a dusk sky image as the environment, interior lamps on. Daylight: sun from the south-east at 40 degrees with a physical sky.</td><td>V-Ray environment, V-Ray Sun and Sky</td></tr>
+        <tr><th scope="row">Cameras</th><td>Physical cameras at eye height with verticals kept upright. Interiors at f/5.6 and 1/40 s, ISO 160 to 640.</td><td>V-Ray Physical Camera</td></tr>
+        <tr><th scope="row">Render</th><td id="render-settings">Progressive sampling to a noise threshold of 0.005, brute-force bounce light with a light cache, denoised. About eight minutes a still, fifteen a panorama.</td><td>V-Ray 7, CPU</td></tr>
+        <tr><th scope="row">Check</th><td>Each frame measured for leaning verticals, blown highlights, crushed shadows, noise, stray bright pixels and size before it counted as final.</td><td>Python, OpenCV</td></tr>
+        <tr><th scope="row">Grade</th><td>Exposure, contrast, a little glow and vignette. The left and right edges of each panorama blended so the join does not show.</td><td>Python, OpenCV</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="props" id="props" aria-labelledby="props-h">
+  <div class="props-title"><h2 id="props-h">Generated<br>props</h2>
+    <p>Nine objects started as a sentence. These are the concept images the meshes were made from.</p></div>
+  <ul class="props-pass">
+    <li><img src="assets/props/wood-stove.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a black cast-iron wood stove"><h3>Wood stove</h3><p class="role">Living room hearth</p><p>Scaled to the 22-inch height on the stove detail and set six inches off the slate.</p><a class="turn" href="#mesh" data-prop="wood-stove">Turn the mesh</a></li>
+    <li><img src="assets/props/claw-foot-tub.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a white claw-foot bathtub"><h3>Claw-foot tub</h3><p class="role">Master bath</p><p>Item X-29 on the fixture schedule, under the window as elevation 12 shows it.</p><a class="turn" href="#mesh" data-prop="claw-foot-tub">Turn the mesh</a></li>
+    <li><img src="assets/props/pedestal-sink.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a white pedestal sink with chrome taps"><h3>Pedestal sink</h3><p class="role">Downstairs bath</p><p>Item X-24: the library only had a wall-hung basin, so this one was generated.</p><a class="turn" href="#mesh" data-prop="pedestal-sink">Turn the mesh</a></li>
+    <li><img src="assets/props/rocking-chair.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of an oak porch rocking chair"><h3>Rocking chair</h3><p class="role">Front porch, twice</p><p>One mesh, placed as two instances facing the front yard.</p><a class="turn" href="#mesh" data-prop="rocking-chair">Turn the mesh</a></li>
+    <li><img src="assets/props/alcove-tub.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a plain white alcove bathtub"><h3>Alcove tub</h3><p class="role">Shared upstairs bath</p><p>Item X-28, sized to the schedule: 30 by 60 by 18 inches.</p><a class="turn" href="#mesh" data-prop="alcove-tub">Turn the mesh</a></li>
+    <li><img src="assets/props/toilet.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a white two-piece toilet"><h3>Two-piece toilet</h3><p class="role">Two bathrooms</p><p>Item X-20. Faces split into white china and chrome by the brightness of the baked texture.</p><a class="turn" href="#mesh" data-prop="toilet">Turn the mesh</a></li>
+    <li><img src="assets/props/schoolhouse-light.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a schoolhouse ceiling light with an opal glass globe"><h3>Schoolhouse light</h3><p class="role">Nine ceiling positions</p><p>Set at the surface-light symbols on the electrical plan, with a light source inside the glass.</p><a class="turn" href="#mesh" data-prop="schoolhouse-light">Turn the mesh</a></li>
+    <li><img src="assets/props/wall-sconce.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a bronze wall sconce with an opal glass shade"><h3>Wall sconce</h3><p class="role">Mantels and glass porches</p><p>Eight placements, each paired with its own V-Ray light.</p><a class="turn" href="#mesh" data-prop="wall-sconce">Turn the mesh</a></li>
+    <li><img src="assets/props/log-basket.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a wicker basket filled with firewood"><h3>Log basket</h3><p class="role">Beside the hearth</p><p>The one prop the drawings do not ask for.</p><a class="turn" href="#mesh" data-prop="log-basket">Turn the mesh</a></li>
+  </ul>
+</section>
+
+<section class="field-paper recipe" id="recipe" aria-labelledby="recipe-h">
+  <h2 id="recipe-h" class="reveal">From a sentence to a mesh</h2>
+  <div class="recipe-grid">
+    <div class="reveal">
+      <h3>Concept image</h3>
+      <p>ComfyUI on my own PC, an RTX 3070 Ti laptop card with 8 GB. The MOSS-Image model at 1024 by 1024, 25 steps, the er_sde sampler, guidance 2.5. Every prompt asks for a studio product photograph of one object, whole and centred, on a plain light grey background, because the next step invents whatever it cannot see.</p>
+    </div>
+    <div class="reveal">
+      <h3>Image to 3D</h3>
+      <p>TRELLIS.2, also inside ComfyUI. The background is removed with BiRefNet, then three stages run: structure, shape at a resolution of 1024, and texture. The mesh is remeshed at 512, reduced to 60,000 faces, unwrapped and given a 4096-pixel colour texture. About four minutes a model, saved as GLB.</p>
+    </div>
+    <div class="reveal">
+      <h3>Into the scene</h3>
+      <p>Imported into 3ds Max, transform reset, scaled to the size on the fixture schedule. Faces are sorted by the brightness of the baked texture into two V-Ray materials, such as white enamel and chrome, so the object reflects light like the things around it. Then it is placed at its plan position.</p>
+    </div>
+  </div>
+  <div class="mesh" id="mesh">
+    <div class="mesh-stage" id="mesh-stage">
+      <canvas id="mesh-canvas" tabindex="0" aria-label="3D view of a generated prop. Drag, or use the arrow keys, to turn it."></canvas>
+      <img id="mesh-fallback" src="assets/props/meshes.jpg" width="1920" height="320" loading="lazy" alt="The generated pedestal sink, rocking chair and wood stove meshes, each seen from two sides">
+      <p class="mesh-note" id="mesh-note" role="status"></p>
+      <div class="mesh-tools">
+        <button type="button" id="mesh-out" aria-label="Zoom out">−</button>
+        <button type="button" id="mesh-in" aria-label="Zoom in">+</button>
+        <button type="button" id="mesh-wire" aria-pressed="false">Wireframe</button>
+      </div>
+    </div>
+    <div class="mesh-side">
+      <h3>Turn the meshes</h3>
+      <p>All nine, as TRELLIS.2 made them, before scaling and V-Ray materials. For the web most are cut to about a third of their triangles, with 1024-pixel textures. These are the only 3D files on the page.</p>
+      <div class="mesh-pick" role="group" aria-label="Choose a prop">
+        <button type="button" data-prop="wood-stove" data-tris="20398" aria-pressed="false">Wood stove</button>
+        <button type="button" data-prop="claw-foot-tub" data-tris="20400" aria-pressed="false">Claw-foot tub</button>
+        <button type="button" data-prop="pedestal-sink" data-tris="20400" aria-pressed="false">Pedestal sink</button>
+        <button type="button" data-prop="rocking-chair" data-tris="20396" aria-pressed="false">Rocking chair</button>
+        <button type="button" data-prop="alcove-tub" data-tris="20398" aria-pressed="false">Alcove tub</button>
+        <button type="button" data-prop="toilet" data-tris="20400" aria-pressed="false">Two-piece toilet</button>
+        <button type="button" data-prop="schoolhouse-light" data-tris="20398" aria-pressed="false">Schoolhouse light</button>
+        <button type="button" data-prop="wall-sconce" data-tris="20398" aria-pressed="false">Wall sconce</button>
+        <button type="button" data-prop="log-basket" data-tris="54438" aria-pressed="false">Log basket</button>
+      </div>
+      <p class="mesh-facts" id="mesh-facts" role="status"></p>
+    </div>
+  </div>
+  <blockquote class="reveal">
+    <p>“Studio product photograph of a single classic matte black cast iron wood burning stove, traditional farmhouse style, standing on four short curved legs, one front door with a dark glass window…”</p>
+    <footer>The start of the wood stove prompt</footer>
+  </blockquote>
+  <div class="stack">
+    <h3 class="reveal">The stack, file by file</h3>
+    <table class="steps stack-table">
+      <caption class="visually-hidden">Each tool and model file used to generate the props, with its source</caption>
+      <thead class="visually-hidden"><tr><th scope="col">Part</th><th scope="col">What was used</th><th scope="col">Licence</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Runner</th><td><a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a> on Windows, using its built-in nodes for both models. Jobs were queued by a small script.</td><td>GPL-3.0</td></tr>
+        <tr><th scope="row">Concept model</th><td><a href="https://github.com/OpenMOSS/MOSS-Image">MOSS-Image</a> by OpenMOSS, the <a href="https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT">SFT checkpoint</a>. Files from <a href="https://huggingface.co/Comfy-Org/MOSS-Image">Comfy-Org/MOSS-Image</a>: <span class="file">moss_image_sft_int8_convrot</span>, text encoder <span class="file">qwen3.5_9b_w4a8_gptq</span>, VAE <span class="file">flux2-vae_small</span>.</td><td>Apache-2.0</td></tr>
+        <tr class="gap"><th scope="row">Concept settings</th><td>1024 by 1024, 25 steps, er_sde sampler, simple schedule, guidance 2.5, skip-layer guidance on layer 22 for the first half. <a href="workflows/moss-image-concept_api.json">Workflow file</a>, <a href="workflows/concept-settings.json">negative prompt</a> and <a href="workflows/prompts.csv">all nine prompts</a>.</td><td></td></tr>
+        <tr><th scope="row">Image to 3D</th><td><a href="https://github.com/microsoft/TRELLIS.2">TRELLIS.2</a> by Microsoft Research, the <a href="https://huggingface.co/microsoft/TRELLIS.2-4B">4B model</a>. Files from <a href="https://huggingface.co/Comfy-Org/TRELLIS.2">Comfy-Org/TRELLIS.2</a>: <a href="https://huggingface.co/Comfy-Org/TRELLIS.2/blob/main/diffusion_models/trellis_2_int8_convrot.safetensors"><span class="file">trellis_2_int8_convrot</span></a>, <a href="https://huggingface.co/Comfy-Org/TRELLIS.2/blob/main/vae/trellis_2_shape_vae_bf16.safetensors"><span class="file">trellis_2_shape_vae_bf16</span></a>, <a href="https://huggingface.co/Comfy-Org/TRELLIS.2/blob/main/vae/trellis_2_texture_vae_bf16.safetensors"><span class="file">trellis_2_texture_vae_bf16</span></a>.</td><td>MIT</td></tr>
+        <tr><th scope="row">Image encoder</th><td>DINOv3 Large, as <a href="https://huggingface.co/Comfy-Org/Pixal3D/blob/main/clip_vision/dino_v3_L_naf_fp32.safetensors"><span class="file">dino_v3_L_naf_fp32</span></a>. It tells TRELLIS.2 what the concept image shows.</td><td>See source</td></tr>
+        <tr><th scope="row">Background removal</th><td>BiRefNet, as <a href="https://huggingface.co/Comfy-Org/BiRefNet/blob/main/background_removal/birefnet.safetensors"><span class="file">birefnet</span></a>, so only the object reaches the 3D step.</td><td>See source</td></tr>
+        <tr class="gap"><th scope="row">3D settings</th><td>Upsample to 1024, remesh at 512, decimate to 60,000 faces, unwrap and bake a 4096-pixel texture, with a 2048 normal map and baked ambient occlusion. <a href="workflows/trellis2-image-to-3d_api.json">Workflow file</a>.</td><td></td></tr>
+        <tr><th scope="row">For this page</th><td><a href="https://gltf-transform.dev/">glTF Transform</a> to shrink the meshes, <a href="https://threejs.org/">three.js</a> for the viewer you can turn.</td><td>MIT</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="notes" id="notes" aria-labelledby="notes-h">
+  <h2 id="notes-h" class="reveal">Where it departs</h2>
+  <div class="notes-cols">
+    <div class="reveal">
+      <h3>From the drawings</h3>
+      <ul>
+        <li>The drive is paved; the site plan shows gravel.</li>
+        <li>The kitchen backsplash is my addition. The elevation shows none.</li>
+        <li>Tall shrubs, wildflower areas, guest parking, waste bins and one oak in the line of the drive are not modelled.</li>
+        <li>The range and vanity taps are library models close to, not matching, the schedule.</li>
+        <li>The slate behind the stove is charcoal, not black, so it reads as tile.</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <h3>From hand work</h3>
+      <ul>
+        <li>The house, cabinets, vanities and trim are script-built geometry, not hand-modelled.</li>
+        <li>Furniture, plants, trees and the car are Chaos Cosmos library models.</li>
+        <li>Nine props are AI-generated meshes, shown above.</li>
+        <li>The grade is a scripted pass, a starting point to be redone by eye.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot" id="credits">
+  <h2 class="visually-hidden">Credits</h2>
+  <div class="foot-cols">
+    <div>
+      <h3>Plans</h3>
+      <p><a href="https://www.freefarmhouse.com/">American Farmhouse: A Design</a>, extended edition of 25 December 2021, by Jay Osborne. Licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Drawing excerpts on this page are his.</p>
+    </div>
+    <div>
+      <h3>Software</h3>
+      <p><a href="https://www.autodesk.com/products/3ds-max/">Autodesk 3ds Max</a> 2027 and <a href="https://www.chaos.com/vray">Chaos V-Ray</a> 7, on evaluation licences. <a href="https://github.com/Comfy-Org/ComfyUI">ComfyUI</a>. Python with <a href="https://opencv.org/">OpenCV</a> and <a href="https://github.com/pymupdf/PyMuPDF">PyMuPDF</a>.</p>
+    </div>
+    <div>
+      <h3>Models and light</h3>
+      <p>Library models from <a href="https://www.chaos.com/cosmos">Chaos Cosmos</a>. Dusk sky <a href="https://polyhaven.com/a/qwantani_dusk_2_puresky">Qwantani Dusk 2 (Pure Sky)</a> by Greg Zaal and Jarod Guest, Poly Haven, CC0. Generated props: <a href="https://github.com/OpenMOSS/MOSS-Image">MOSS-Image</a> and <a href="https://github.com/microsoft/TRELLIS.2">TRELLIS.2</a>.</p>
+    </div>
+    <div>
+      <h3>Made by</h3>
+      <p>Jeremy Anderson, with Claude (Anthropic) writing and running the 3ds Max scripts. <a href="https://jeremyanderson.tech/">jeremyanderson.tech</a></p>
+    </div>
+  </div>
+  <div class="foot-mid"></div>
+  <div class="foot-mark">
+    <svg viewBox="0 0 1000 108" role="img" aria-label="American Farmhouse"><text x="500" y="92" text-anchor="middle" textLength="992" lengthAdjust="spacingAndGlyphs">AMERICAN FARMHOUSE</text></svg>
+    <p>Renders of this design are shared under CC BY-SA 4.0, as the plan licence asks. Not affiliated with Autodesk, Chaos or the plan's author.</p>
+  </div>
+</footer>
+
+<dialog id="lightbox" aria-label="Full-size render">
+  <button type="button" id="lb-close">Close</button>
+  <img id="lb-img" src="" alt="">
+  <p id="lb-cap"></p>
+</dialog>
+
+<script src="assets/pano.js"></script>
+<script src="assets/site.js"></script>
+<script type="module" src="assets/props3d.js"></script>
+</body>
+</html>

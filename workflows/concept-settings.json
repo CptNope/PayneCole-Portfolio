@@ -1,0 +1,18 @@
+{
+ "game": "Archviz",
+ "generate_at": [
+  1024,
+  1024
+ ],
+ "seeds": [
+  2000,
+  99999
+ ],
+ "batch": 1,
+ "workflow": "moss-sprite_api.json",
+ "lora": {
+  "file": ""
+ },
+ "negative": "text, letters, watermark, logo, border, frame, people, room, interior, scenery, floor, wall, cast shadow, fire, flames, smoke, cropped, cut off, multiple objects, blurry, cartoon, illustration",
+ "notes": "Product-style reference images for image-to-3D props used in architectural renders."
+}
