@@ -21,9 +21,12 @@ The page is plain HTML, CSS and JavaScript with no build step. `.nojekyll` tells
 | `assets/renders/` | Stills at 800, 1600 and 2880 pixels wide; the hero at up to 3840 |
 | `assets/pano/` | Four 360° renders at 6000 × 3000, with 4096 × 2048 copies for phones |
 | `assets/plans/` | Excerpts from the plan set |
-| `assets/props/` | Concept images and mesh views of the generated props |
+| `assets/props/` | Concept images of the generated props |
+| `assets/models/` | The nine generated props as GLB, reduced for the web |
+| `assets/props3d.js` | The orbit viewer, bundled from `src/props3d.js` with three.js (MIT) |
+| `workflows/` | The two ComfyUI workflow files, the negative prompt and all nine prompts |
 
-No 3D model files are published here, only images.
+The only 3D files published here are the nine AI-generated props. No library models and no scene file are included.
 
 ## Credits and licences
 
