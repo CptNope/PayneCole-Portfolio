@@ -73,7 +73,7 @@ function start() {
       loop();
     };
     if (cache.has(id)) { ready(cache.get(id)); return; }
-    loader.load('assets/models/' + id + '.glb', (g) => { cache.set(id, g.scene); ready(g.scene); },
+    loader.load((window.PROP_MODELS && window.PROP_MODELS[id]) || 'assets/models/' + id + '.glb', (g) => { cache.set(id, g.scene); ready(g.scene); },
       undefined, () => { if (name === id) note.textContent = 'This mesh could not be loaded.'; });
   }
   function loop() {
