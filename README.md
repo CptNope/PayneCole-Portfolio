@@ -1,4 +1,4 @@
-# American Farmhouse: a 3ds Max and V-Ray render study
+# American Farmhouse: an interactive architectural visualization study
 
 A single-page site: fourteen stills, four 360° rooms and the exact workflow behind them.
 The house is Jay Osborne's open-source *American Farmhouse* plan set, rebuilt in 3ds Max and rendered in V-Ray.
@@ -36,5 +36,5 @@ The only 3D files published here are the nine AI-generated props. No library mod
 - **Library models:** Chaos Cosmos, used in the renders only.
 - **Dusk sky:** "Qwantani Dusk 2 (Pure Sky)" from Poly Haven, CC0.
 - **Generated props:** MOSS-Image for concept images, Microsoft TRELLIS.2 for image-to-3D, both run locally in ComfyUI.
-- **Scripting:** the 3ds Max build was scripted by Claude (Anthropic) under Jeremy Anderson's direction. An earlier draft scene was started with ChatGPT.
+- **Made by:** Jeremy Anderson: workflow design, 3D implementation, interactive web development, and AI-assisted scripting with Claude (Anthropic), which wrote and ran the 3ds Max scripts under his direction. An earlier draft scene was started with ChatGPT.
 - **Fonts:** Zodiak (Fontshare) and Hanken Grotesk (Google Fonts), loaded from their own servers.

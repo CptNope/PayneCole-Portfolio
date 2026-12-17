@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>American Farmhouse: a 3ds Max and V-Ray render study</title>
-<meta name="description" content="Jay Osborne's open-source American Farmhouse plans rebuilt in 3ds Max and rendered in V-Ray: fourteen stills, four 360° rooms and the exact workflow, including props generated with ComfyUI and TRELLIS.2.">
-<meta property="og:title" content="American Farmhouse: a 3ds Max and V-Ray render study">
-<meta property="og:description" content="Fourteen stills, four 360° rooms and the exact workflow behind them.">
+<title>American Farmhouse: an interactive architectural visualization study</title>
+<meta name="description" content="Jay Osborne's open-source American Farmhouse plans rebuilt in 3ds Max and rendered in V-Ray, with props generated in ComfyUI and TRELLIS.2 and delivered in the browser: fourteen stills, four 360° rooms, nine 3D props and the exact workflow.">
+<meta property="og:title" content="American Farmhouse: an interactive architectural visualization study">
+<meta property="og:description" content="Plans to 3ds Max and V-Ray, AI-generated props, 360° rooms and interactive 3D in the browser.">
 <meta property="og:image" content="assets/renders/hero-1200.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,9 +26,9 @@
     <img src="assets/renders/exterior-front-1600.jpg" srcset="assets/renders/exterior-front-1600.jpg 1600w, assets/renders/exterior-front-2880.jpg 2880w" sizes="100vw" width="2880" height="1800" alt="" loading="lazy">
     <img src="assets/renders/exterior-north-east-1600.jpg" srcset="assets/renders/exterior-north-east-1600.jpg 1600w, assets/renders/exterior-north-east-2880.jpg 2880w" sizes="100vw" width="2880" height="1800" alt="" loading="lazy">
   </div>
-  <p class="letterhead">Jeremy Anderson<br>Render study<br>December 2026</p>
+  <p class="letterhead">Jeremy Anderson<br>Interactive Architectural<br>Visualization Study<br>December 2026</p>
   <nav class="hero-nav" aria-label="Sections">
-    <a href="#renders">Renders</a><a href="#rooms">360° rooms</a><a href="#workflow">Workflow</a><a href="#credits">Credits</a>
+    <a href="#renders">Renders</a><a href="#rooms">360° rooms</a><a href="#mesh">3D props</a><a href="#workflow">Workflow</a><a href="#credits">Credits</a>
   </nav>
   <div class="hero-foot">
     <h1>American<br>Farmhouse</h1>
@@ -45,8 +45,8 @@
   <h2 id="intro-h" class="visually-hidden">What this is</h2>
   <p class="statement reveal">Jay Osborne drew this farmhouse and gave the plans away: 1,945 square feet, a wrap-around porch, one acre.</p>
   <div class="intro-cols">
-    <p class="reveal">This study builds the house in 3ds Max to the dimensions on his sheets, lights it twice, and renders it in V-Ray: fourteen stills and four rooms you can stand in.</p>
-    <p class="reveal">The modelling was scripted with an AI assistant under my direction. Further down, the page says exactly which parts were scripted, which came from a library and which were generated, and with what settings.</p>
+    <p class="reveal">This study takes his plans through the whole path: built in 3ds Max to the dimensions on the sheets, rendered in V-Ray, extended with props generated on my own PC, and delivered in the browser as stills, 360° rooms and 3D you can turn.</p>
+    <p class="reveal">I am not a veteran 3ds Max artist. What this shows is how quickly I can learn a specialist workflow and extend it with AI, automation, real-time 3D and interactive delivery. The page says exactly which parts were scripted with AI, which came from a library and which were generated.</p>
   </div>
 </section>
 
@@ -100,7 +100,7 @@
 
 <section class="tiles" id="renders" aria-labelledby="renders-h">
   <div class="tiles-grid">
-    <h2 id="renders-h" class="reveal">Every<br>final frame</h2>
+    <h2 id="renders-h" class="reveal">Selected<br>final frames</h2>
     <!-- tiles are written by site.js from the list below, and work as plain links without it -->
     <ul id="tile-list">
       <li><a href="assets/renders/hero-3840.jpg" data-s="exterior-south-east" data-look="Blue hour">Exterior, south-east</a></li>
@@ -148,7 +148,7 @@
   <h2 id="flow-h" class="reveal">From twelve sheets<br>to fourteen frames</h2>
   <div class="list-body">
     <div class="list-aside">
-      <p class="reveal">Every change went into 3ds Max as a short Python job, about 240 of them, each one saved. Claude, Anthropic's AI model, wrote and ran the scripts. I chose the plans, reviewed every room in test renders and called the fixes.</p>
+      <p class="reveal">I chose the plans, set up the workflow, reviewed every room in test renders and called the fixes. The 3ds Max build itself was scripted with Claude, Anthropic's AI model: about 240 short Python jobs, each one saved so the build can be replayed.</p>
       <p class="reveal">An earlier draft of the scene was started with ChatGPT through the 3ds Max MCP server, then rebuilt to the drawings.</p>
       <img class="reveal" src="assets/plans/first-floor.png" width="1700" height="1632" loading="lazy" alt="Sheet A1.0, the dimensioned first-floor plan the walls were built from">
     </div>
@@ -177,20 +177,21 @@
   <div class="props-title"><h2 id="props-h">Generated<br>props</h2>
     <p>Nine objects started as a sentence. These are the concept images the meshes were made from.</p></div>
   <ul class="props-pass">
-    <li><img src="assets/props/wood-stove.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a black cast-iron wood stove"><h3>Wood stove</h3><p class="role">Living room hearth</p><p>Scaled to the 22-inch height on the stove detail and set six inches off the slate.</p><a class="turn" href="#mesh" data-prop="wood-stove">Turn the mesh</a></li>
-    <li><img src="assets/props/claw-foot-tub.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a white claw-foot bathtub"><h3>Claw-foot tub</h3><p class="role">Master bath</p><p>Item X-29 on the fixture schedule, under the window as elevation 12 shows it.</p><a class="turn" href="#mesh" data-prop="claw-foot-tub">Turn the mesh</a></li>
-    <li><img src="assets/props/pedestal-sink.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a white pedestal sink with chrome taps"><h3>Pedestal sink</h3><p class="role">Downstairs bath</p><p>Item X-24: the library only had a wall-hung basin, so this one was generated.</p><a class="turn" href="#mesh" data-prop="pedestal-sink">Turn the mesh</a></li>
-    <li><img src="assets/props/rocking-chair.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of an oak porch rocking chair"><h3>Rocking chair</h3><p class="role">Front porch, twice</p><p>One mesh, placed as two instances facing the front yard.</p><a class="turn" href="#mesh" data-prop="rocking-chair">Turn the mesh</a></li>
-    <li><img src="assets/props/alcove-tub.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a plain white alcove bathtub"><h3>Alcove tub</h3><p class="role">Shared upstairs bath</p><p>Item X-28, sized to the schedule: 30 by 60 by 18 inches.</p><a class="turn" href="#mesh" data-prop="alcove-tub">Turn the mesh</a></li>
-    <li><img src="assets/props/toilet.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a white two-piece toilet"><h3>Two-piece toilet</h3><p class="role">Two bathrooms</p><p>Item X-20. Faces split into white china and chrome by the brightness of the baked texture.</p><a class="turn" href="#mesh" data-prop="toilet">Turn the mesh</a></li>
-    <li><img src="assets/props/schoolhouse-light.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a schoolhouse ceiling light with an opal glass globe"><h3>Schoolhouse light</h3><p class="role">Nine ceiling positions</p><p>Set at the surface-light symbols on the electrical plan, with a light source inside the glass.</p><a class="turn" href="#mesh" data-prop="schoolhouse-light">Turn the mesh</a></li>
-    <li><img src="assets/props/wall-sconce.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a bronze wall sconce with an opal glass shade"><h3>Wall sconce</h3><p class="role">Mantels and glass porches</p><p>Eight placements, each paired with its own V-Ray light.</p><a class="turn" href="#mesh" data-prop="wall-sconce">Turn the mesh</a></li>
-    <li><img src="assets/props/log-basket.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a wicker basket filled with firewood"><h3>Log basket</h3><p class="role">Beside the hearth</p><p>The one prop the drawings do not ask for.</p><a class="turn" href="#mesh" data-prop="log-basket">Turn the mesh</a></li>
+    <li><img src="assets/props/wood-stove.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a black cast-iron wood stove"><h3>Wood stove</h3><p class="role">Living room hearth</p><p>Scaled to the 22-inch height on the stove detail and set six inches off the slate.</p><a class="turn" href="#mesh" data-prop="wood-stove">Explore interactive 3D</a></li>
+    <li><img src="assets/props/claw-foot-tub.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a white claw-foot bathtub"><h3>Claw-foot tub</h3><p class="role">Master bath</p><p>Item X-29 on the fixture schedule, under the window as elevation 12 shows it.</p><a class="turn" href="#mesh" data-prop="claw-foot-tub">Explore interactive 3D</a></li>
+    <li><img src="assets/props/pedestal-sink.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a white pedestal sink with chrome taps"><h3>Pedestal sink</h3><p class="role">Downstairs bath</p><p>Item X-24: the library only had a wall-hung basin, so this one was generated.</p><a class="turn" href="#mesh" data-prop="pedestal-sink">Explore interactive 3D</a></li>
+    <li><img src="assets/props/rocking-chair.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of an oak porch rocking chair"><h3>Rocking chair</h3><p class="role">Front porch, twice</p><p>One mesh, placed as two instances facing the front yard.</p><a class="turn" href="#mesh" data-prop="rocking-chair">Explore interactive 3D</a></li>
+    <li><img src="assets/props/alcove-tub.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a plain white alcove bathtub"><h3>Alcove tub</h3><p class="role">Shared upstairs bath</p><p>Item X-28, sized to the schedule: 30 by 60 by 18 inches.</p><a class="turn" href="#mesh" data-prop="alcove-tub">Explore interactive 3D</a></li>
+    <li><img src="assets/props/toilet.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a white two-piece toilet"><h3>Two-piece toilet</h3><p class="role">Two bathrooms</p><p>Item X-20. Faces split into white china and chrome by the brightness of the baked texture.</p><a class="turn" href="#mesh" data-prop="toilet">Explore interactive 3D</a></li>
+    <li><img src="assets/props/schoolhouse-light.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a schoolhouse ceiling light with an opal glass globe"><h3>Schoolhouse light</h3><p class="role">Nine ceiling positions</p><p>Set at the surface-light symbols on the electrical plan, with a light source inside the glass.</p><a class="turn" href="#mesh" data-prop="schoolhouse-light">Explore interactive 3D</a></li>
+    <li><img src="assets/props/wall-sconce.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a bronze wall sconce with an opal glass shade"><h3>Wall sconce</h3><p class="role">Mantels and glass porches</p><p>Eight placements, each paired with its own V-Ray light.</p><a class="turn" href="#mesh" data-prop="wall-sconce">Explore interactive 3D</a></li>
+    <li><img src="assets/props/log-basket.jpg" width="800" height="1000" loading="lazy" alt="Generated concept image of a wicker basket filled with firewood"><h3>Log basket</h3><p class="role">Beside the hearth</p><p>The one prop the drawings do not ask for.</p><a class="turn" href="#mesh" data-prop="log-basket">Explore interactive 3D</a></li>
   </ul>
 </section>
 
 <section class="field-paper recipe" id="recipe" aria-labelledby="recipe-h">
   <h2 id="recipe-h" class="reveal">From a sentence to a mesh</h2>
+  <p class="recipe-lead reveal">Where the asset library had no close match, I generated the prop on my own PC, turned the image into a 3D mesh, brought it into 3ds Max, scaled it and gave it materials to match the drawings, then optimized it for the web.</p>
   <div class="recipe-grid">
     <div class="reveal">
       <h3>Concept image</h3>
@@ -217,7 +218,7 @@
       </div>
     </div>
     <div class="mesh-side">
-      <h3>Turn the meshes</h3>
+      <h3>Explore the props in 3D</h3>
       <p>All nine, as TRELLIS.2 made them, before scaling and V-Ray materials. For the web most are cut to about a third of their triangles, with 1024-pixel textures. These are the only 3D files on the page.</p>
       <div class="mesh-pick" role="group" aria-label="Choose a prop">
         <button type="button" data-prop="wood-stove" data-tris="20398" aria-pressed="false">Wood stove</button>
@@ -250,7 +251,30 @@
         <tr><th scope="row">Image encoder</th><td>DINOv3 Large, as <a href="https://huggingface.co/Comfy-Org/Pixal3D/blob/main/clip_vision/dino_v3_L_naf_fp32.safetensors"><span class="file">dino_v3_L_naf_fp32</span></a>. It tells TRELLIS.2 what the concept image shows.</td><td>See source</td></tr>
         <tr><th scope="row">Background removal</th><td>BiRefNet, as <a href="https://huggingface.co/Comfy-Org/BiRefNet/blob/main/background_removal/birefnet.safetensors"><span class="file">birefnet</span></a>, so only the object reaches the 3D step.</td><td>See source</td></tr>
         <tr class="gap"><th scope="row">3D settings</th><td>Upsample to 1024, remesh at 512, decimate to 60,000 faces, unwrap and bake a 4096-pixel texture, with a 2048 normal map and baked ambient occlusion. <a href="workflows/trellis2-image-to-3d_api.json">Workflow file</a>.</td><td></td></tr>
-        <tr><th scope="row">For this page</th><td><a href="https://gltf-transform.dev/">glTF Transform</a> to shrink the meshes, <a href="https://threejs.org/">three.js</a> for the viewer you can turn.</td><td>MIT</td></tr>
+        <tr><th scope="row">For this page</th><td><a href="https://gltf-transform.dev/">glTF Transform</a> to shrink the meshes, <a href="https://threejs.org/">three.js</a> for the interactive 3D viewer.</td><td>MIT</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="field-black skill" id="skill" aria-labelledby="skill-h">
+  <h2 id="skill-h" class="reveal">Packaged as a Claude skill</h2>
+  <div class="skill-body">
+    <div class="skill-say">
+      <p class="reveal">The ComfyUI and TRELLIS.2 steps are not a one-off. They live in a custom Claude skill: a folder holding a file of instructions, with scripts and reference files beside it, that Claude loads when a task matches. The next prop takes one request.</p>
+      <p class="reveal">I first built the skill for a game character and reused it here for the nine props. A second skill covers the 3ds Max and V-Ray side: connecting to 3ds Max, building from drawings, lighting, render checks and grading.</p>
+      <p class="reveal"><a href="https://support.claude.com/en/articles/12512198-how-to-create-custom-skills">Anthropic's guide to creating custom skills</a></p>
+    </div>
+    <table class="steps skill-table">
+      <caption class="visually-hidden">How the skill was made, step by step</caption>
+      <thead class="visually-hidden"><tr><th scope="col">Step</th><th scope="col">What it involves</th><th scope="col">In the skill</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Do it once by hand</th><td>Work one object through with Claude until the result is right, and keep notes on everything that failed on the way.</td><td></td></tr>
+        <tr><th scope="row">Write down what worked</th><td>When to use it, where each program runs, the steps in order, the settings that fit an 8 GB graphics card, and the approaches that failed so they are not tried again.</td><td><span class="file">SKILL.md</span></td></tr>
+        <tr><th scope="row">Bundle the files</th><td>The workflows in ComfyUI's API format and the list of model files with their download addresses and sizes.</td><td><span class="file">workflows/</span> <span class="file">downloads/</span></td></tr>
+        <tr class="gap"><th scope="row">Give Claude a way to run it</th><td>A folder on my PC watched by a small script. Claude writes a job file there, ComfyUI runs it, and a result file comes back.</td><td>Queue folder</td></tr>
+        <tr><th scope="row">Let it check its own output</th><td>A script draws any generated mesh from five sides without a graphics card, so the mesh is looked at before it goes into the scene.</td><td><span class="file">scripts/render_views.py</span></td></tr>
+        <tr><th scope="row">Reuse it</th><td>For a new prop: write the prompt, queue the concept image, pick one, queue the mesh, check it, import it. About five minutes of computer time for each object.</td><td></td></tr>
       </tbody>
     </table>
   </div>
@@ -300,7 +324,7 @@
     </div>
     <div>
       <h3>Made by</h3>
-      <p>Jeremy Anderson, with Claude (Anthropic) writing and running the 3ds Max scripts. <a href="https://jeremyanderson.tech/">jeremyanderson.tech</a></p>
+      <p>Jeremy Anderson: workflow design, 3D implementation, interactive web development, and AI-assisted scripting with Claude. <a href="https://jeremyanderson.tech/">jeremyanderson.tech</a></p>
     </div>
   </div>
   <div class="foot-mid"></div>
